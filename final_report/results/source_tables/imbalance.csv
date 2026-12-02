@@ -1,0 +1,4 @@
+"Model","macroF1","macroF1_SD","Kappa","Accuracy"
+"No adjustment",0.403,0.002,0.235,0.463
+"Class weights",0.408,0.002,0.227,0.397
+"Down-sampling",0.407,0.002,0.225,0.395

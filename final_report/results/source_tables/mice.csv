@@ -1,0 +1,3 @@
+"Model","macroF1","macroF1_SD","Kappa","Accuracy"
+"mice (CART), outcome excluded",0.395,0.007,0.214,0.385
+"Median + missingness levels (used)",0.399,0.007,0.218,0.388

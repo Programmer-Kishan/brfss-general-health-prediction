@@ -1,0 +1,4 @@
+"Check","macroF1","Kappa","Accuracy","Poor_recall","MAE_tiers","adjacent_share_of_errors"
+"Multinomial, all predictors, imputed",0.412,0.233,0.402,0.758,0.779,0.737
+"Without unhealthy physical days",0.37,0.203,0.375,0.667,0.843,0.705
+"Complete cases only (63% of training rows)",0.414,0.231,0.404,0.743,0.773,0.742

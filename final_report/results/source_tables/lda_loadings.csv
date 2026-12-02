@@ -1,0 +1,71 @@
+"term","LD1"
+"Age",0.0652858500963553
+"Physical_Health_Days",0.769884255653718
+"Mental_Health_Days",0.167912856188779
+"Sleep_Hours",-0.0332128292924759
+"SexMale",0.0670196199145532
+"Education",-0.0971898095436868
+"Income",-0.0715045050814825
+"Income_missing_reasonRefused",0.00232702928118098
+"Income_missing_reasonDon't know",0.0350240250429002
+"Income_missing_reasonNot asked",-0.00461837005484895
+"EmploymentSelf-employed",-0.0275228383815747
+"EmploymentOut of work",0.0168759580642916
+"EmploymentHomemaker",0.000704520451075858
+"EmploymentStudent",-0.0135269638082742
+"EmploymentRetired",0.00356180692044183
+"EmploymentUnable to work",0.180167187175032
+"EmploymentMissing",0.0116548589855668
+"MaritalDivorced",-0.000454637573433099
+"MaritalWidowed",0.00403307156672946
+"MaritalSeparated",0.0131984232998027
+"MaritalNever married",0.00853362647874422
+"MaritalUnmarried couple",0.00194801564245601
+"MaritalMissing",0.000882801323288448
+"RaceBlack NH",0.0250955063627978
+"RaceAsian NH",0.0245712659042503
+"RaceAI/AN NH",0.0177164433858244
+"RaceHispanic",0.0516047264421695
+"RaceOther NH",0.0102738041687224
+"Smoking_StatusOccasional smoker",0.00147356521468572
+"Smoking_StatusFormer smoker",-0.0167028305961096
+"Smoking_StatusNever smoked",-0.031292779279469
+"Smoking_StatusNot reported",-0.0197277305718927
+"Physical_ActivityYes",-0.119941676936753
+"Physical_ActivityMissing",-0.00261870669480398
+"Heavy_DrinkerYes",-0.00429986391147098
+"Heavy_DrinkerNot reported",0.0078979117456088
+"DiabetesPre-diabetes",0.0234886257104511
+"DiabetesYes",0.141006275614341
+"DiabetesMissing",0.00620701990997793
+"StrokeYes",0.0784674005527718
+"StrokeMissing",0.00966539858833456
+"COPDYes",0.138984171339531
+"COPDMissing",0.00897794871003621
+"DepressionYes",0.0366569811732972
+"DepressionMissing",0.0208811846150392
+"Kidney_DiseaseYes",0.113046890660453
+"Kidney_DiseaseMissing",0.0183413738246458
+"ArthritisYes",0.0240107249306501
+"ArthritisMissing",5.71840010147987e-05
+"AsthmaFormer",-0.024460893485465
+"AsthmaNever",-0.0377580654843445
+"AsthmaMissing",-0.00521276635471761
+"InsuranceYes",-0.0130968335940945
+"InsuranceMissing",0.00363838080175444
+"Cost_BarrierYes",0.0838585863835457
+"Cost_BarrierMissing",0.0186946580512546
+"Checkup1-2 years",-0.0071332912759314
+"Checkup2-5 years",-0.00337984911603779
+"Checkup5+ years",-0.00189858347645411
+"CheckupNever",-0.00307591600001269
+"CheckupMissing",0.0223400838278147
+"Difficulty_WalkingYes",0.225162830263304
+"Difficulty_WalkingMissing",0.0282470448938538
+"BMI_missing",0.0196313147529415
+"Heart_Disease_or_Heart_AttackYes",0.153324018207039
+"Heart_Disease_or_Heart_AttackMissing",0.0399845261014256
+"BMI_ns1",-0.0640614594188924
+"BMI_ns2",-0.00477436583060901
+"BMI_ns3",-0.0350015887585122
+"BMI_ns4",0.0620744816804228

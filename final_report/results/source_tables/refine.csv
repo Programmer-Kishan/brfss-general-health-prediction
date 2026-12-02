@@ -1,0 +1,5 @@
+"Model","macroF1","macroF1_SD","Kappa","Accuracy"
+"Reference (linear BMI, no merges)",0.4078,0.0015,0.2269,0.3967
+"BMI as natural spline (df = 4)",0.4107,0.0014,0.2297,0.3999
+"Merge Heart_Disease + Heart_Attack",0.4077,0.0015,0.2268,0.3967
+"Merge Arthritis + Difficulty_Walking",0.4045,0.0015,0.2235,0.3937

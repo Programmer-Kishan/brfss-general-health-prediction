@@ -1,0 +1,9 @@
+"Model","macroF1","Kappa","Accuracy","macroF1_SD"
+"Multinomial logistic",0.411,0.229,0.4,0.001
+"Multinomial lasso",0.411,0.229,0.4,0.001
+"LDA",0.409,0.228,0.407,0.002
+"RBF SVM (20,000 subsample)",0.405,0.222,0.397,0.01
+"Proportional odds (ordinal baseline)",0.404,0.21,0.389,0.001
+"kNN (50,000 subsample)",0.33,0.132,0.333,0.005
+"Stratified random",0.2006962,0.0007661,0.26359,NA
+"Majority class",0.1002359,0,0.3343827,NA

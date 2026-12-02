@@ -1,0 +1,22 @@
+# Large data files (download / regenerate, see README)
+data/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Knitting by-products
+*_cache/
+*_files/
+results_smoke/
+cache_smoke/
+*.log
+*.aux
+*.tex
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

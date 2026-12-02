@@ -1,0 +1,5 @@
+"Model","macroF1","macroF1_SD","Kappa","Accuracy"
+"polr, no adjustment",0.384,0.002,0.224,0.458
+"polr, class weights",0.404,0.001,0.21,0.389
+"LDA, empirical priors",0.395,0.002,0.232,0.454
+"LDA, equal priors",0.409,0.002,0.228,0.407
